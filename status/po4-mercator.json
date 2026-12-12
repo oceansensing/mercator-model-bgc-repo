@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "product": "po4-mercator",
+ "title": "Mercator Ocean surface phosphate",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T16:43:13Z",
+ "updated": "2026-12-12T04:51:13Z",
+ "hour": "2026-12-12T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2026-12-12T00:00:00Z"
+ ],
+ "files": {
+  "po4-mercator.json": {
+   "bytes": 6193425,
+   "sha256": "d080c7d43f6c5c99f90b7c5e7637479192aef7731074234a5e1726029b35bb32"
+  }
+ }
+}
