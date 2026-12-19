@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "product": "no3-mercator",
+ "title": "Mercator Ocean surface nitrate",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T16:43:35Z",
+ "updated": "2026-12-19T04:46:33Z",
+ "hour": "2026-12-19T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2026-12-19T00:00:00Z"
+ ],
+ "files": {
+  "no3-mercator.json": {
+   "bytes": 5707594,
+   "sha256": "40214bc333cf029b2c1d20e9b89b5e50ac50c29d5cbaee51351ce233124119f6"
+  }
+ }
+}
