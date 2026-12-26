@@ -1,0 +1,559 @@
+{
+ "schema": 1,
+ "product": "talk-mercator-levels",
+ "title": "Mercator Ocean total alkalinity at each level, daily means",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T10:44:29Z",
+ "began": "2026-12-26T10:43:12Z",
+ "updated": "2026-12-26T04:57:51Z",
+ "hour": "2026-12-26T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2026-12-26T00:00:00Z"
+ ],
+ "files": {
+  "talk-mercator-0m.json": {
+   "bytes": 393809,
+   "sha256": "b0c60d87ba667e1e4dca6e5a680681c4adaf18f4562b25a990fcc5d810e14887"
+  },
+  "talk-mercator-0m.v20261226T0000Z.json": {
+   "bytes": 393120
+  },
+  "talk-mercator-1062m.json": {
+   "bytes": 380816,
+   "sha256": "f768c362ed6946f958df6bd80c426967d7802dfeac6f5820553f9ee4a5c975dc"
+  },
+  "talk-mercator-1062m.v20261226T0000Z.json": {
+   "bytes": 380112
+  },
+  "talk-mercator-10m.json": {
+   "bytes": 393770,
+   "sha256": "960121214555d070862ce69a2c08954c580f4bb8f81bfc4e0039969e41dd076d"
+  },
+  "talk-mercator-10m.v20261226T0000Z.json": {
+   "bytes": 393076
+  },
+  "talk-mercator-110m.json": {
+   "bytes": 388273,
+   "sha256": "9f133d12aef6e599d00a175422f45ed08812239ab3a74f81dea533a3afcb45bc"
+  },
+  "talk-mercator-110m.v20261226T0000Z.json": {
+   "bytes": 387574
+  },
+  "talk-mercator-11m.json": {
+   "bytes": 393751,
+   "sha256": "91968117be93a9269b76b0c3191394e55f78a661d6af8f2cda9f1fa702afdeee"
+  },
+  "talk-mercator-11m.v20261226T0000Z.json": {
+   "bytes": 393057
+  },
+  "talk-mercator-1245m.json": {
+   "bytes": 380154,
+   "sha256": "e78d9c003c4fddc99674c0aac4615977a285d6d296cc0314b2e780f65a234514"
+  },
+  "talk-mercator-1245m.v20261226T0000Z.json": {
+   "bytes": 379450
+  },
+  "talk-mercator-131m.json": {
+   "bytes": 387769,
+   "sha256": "4985b2c7233610a76f123655d87ff7dd62f66785f63d5eb55e4456f2fe2dc3d9"
+  },
+  "talk-mercator-131m.v20261226T0000Z.json": {
+   "bytes": 387070
+  },
+  "talk-mercator-13m.json": {
+   "bytes": 393027,
+   "sha256": "f244e8bc2f8211c3db1124cb90d312dad8ab3d5cae4dfa436618ffd00b53fa06"
+  },
+  "talk-mercator-13m.v20261226T0000Z.json": {
+   "bytes": 392333
+  },
+  "talk-mercator-1452m.json": {
+   "bytes": 379272,
+   "sha256": "5ebaffedd500b1dddce1a457b2b0ca31e3625735b39f27d192dcbf0080d17b5b"
+  },
+  "talk-mercator-1452m.v20261226T0000Z.json": {
+   "bytes": 378568
+  },
+  "talk-mercator-156m.json": {
+   "bytes": 387275,
+   "sha256": "bd4cc3db0ef7d8d8e5fd62dae0e809604333c414d54897db5b08d1b0002a6aea"
+  },
+  "talk-mercator-156m.v20261226T0000Z.json": {
+   "bytes": 386576
+  },
+  "talk-mercator-1684m.json": {
+   "bytes": 378258,
+   "sha256": "0c3766bb3c56b7b37bf2f1dd8ddb43166917b6d4204609be69c05ea887025292"
+  },
+  "talk-mercator-1684m.v20261226T0000Z.json": {
+   "bytes": 377554
+  },
+  "talk-mercator-16m.json": {
+   "bytes": 392888,
+   "sha256": "5bc8237cdbc0d6e22eb8d4e9a3fef126ebd0c843a2444b9bb77f6088da500f6f"
+  },
+  "talk-mercator-16m.v20261226T0000Z.json": {
+   "bytes": 392194
+  },
+  "talk-mercator-186m.json": {
+   "bytes": 386693,
+   "sha256": "074e906bf204e28883fb8fca23088461dd20e88a8b94567d9001cd4993e9cc7e"
+  },
+  "talk-mercator-186m.v20261226T0000Z.json": {
+   "bytes": 385994
+  },
+  "talk-mercator-18m.json": {
+   "bytes": 392705,
+   "sha256": "67016ca1cf7f1b46cee7291c2efa918d4e6969f65172b2b62d318abcdebbebb3"
+  },
+  "talk-mercator-18m.v20261226T0000Z.json": {
+   "bytes": 392011
+  },
+  "talk-mercator-1942m.json": {
+   "bytes": 376862,
+   "sha256": "737ab7cab1c068216adc9cbb9bce6ccf8ad4d985107a947ff897ed607071f7a2"
+  },
+  "talk-mercator-1942m.v20261226T0000Z.json": {
+   "bytes": 376158
+  },
+  "talk-mercator-2225m.json": {
+   "bytes": 375154,
+   "sha256": "ad7a1337df2c8f4fe1705c580052e676935ec19e29e340c694be410ab7eea713"
+  },
+  "talk-mercator-2225m.v20261226T0000Z.json": {
+   "bytes": 374450
+  },
+  "talk-mercator-222m.json": {
+   "bytes": 385977,
+   "sha256": "f385128ec199733100e3fc7e79562f403fa47bd045186ab7a8c65b99bab69140"
+  },
+  "talk-mercator-222m.v20261226T0000Z.json": {
+   "bytes": 385278
+  },
+  "talk-mercator-22m.json": {
+   "bytes": 392489,
+   "sha256": "6807e7fd5160652bbb567194fa36a53766b9b1ba89b2f2a334a875b3a71a178d"
+  },
+  "talk-mercator-22m.v20261226T0000Z.json": {
+   "bytes": 391795
+  },
+  "talk-mercator-2533m.json": {
+   "bytes": 372930,
+   "sha256": "faefc76294156d3aefa1207c86f8168f2d6fd833bf4fa2f03dde188885b64817"
+  },
+  "talk-mercator-2533m.v20261226T0000Z.json": {
+   "bytes": 372226
+  },
+  "talk-mercator-25m.json": {
+   "bytes": 392240,
+   "sha256": "ab057298acdf66e40b5da405b22a93572b2dc7b6ff17f27d78f3809cafcc2606"
+  },
+  "talk-mercator-25m.v20261226T0000Z.json": {
+   "bytes": 391546
+  },
+  "talk-mercator-266m.json": {
+   "bytes": 385411,
+   "sha256": "acab5a1377e60b070e913b8bd99bfa15632a212b10dceae5a35753f70215c115"
+  },
+  "talk-mercator-266m.v20261226T0000Z.json": {
+   "bytes": 384712
+  },
+  "talk-mercator-2866m.json": {
+   "bytes": 369809,
+   "sha256": "3285789191eff83725fb3ce22b2993889077288e726fc5c0cb435f688defd660"
+  },
+  "talk-mercator-2866m.v20261226T0000Z.json": {
+   "bytes": 369105
+  },
+  "talk-mercator-29m.json": {
+   "bytes": 391998,
+   "sha256": "06ab674e918d60593185eacde3b444a14508415fc86c7dd98c9db3c7bf1e4a9b"
+  },
+  "talk-mercator-29m.v20261226T0000Z.json": {
+   "bytes": 391304
+  },
+  "talk-mercator-2m.json": {
+   "bytes": 393793,
+   "sha256": "4d917024c2bd473e935cc31ac20c4a68f3e478fdb3d80080bbf64287f168a787"
+  },
+  "talk-mercator-2m.v20261226T0000Z.json": {
+   "bytes": 393104
+  },
+  "talk-mercator-318m.json": {
+   "bytes": 384843,
+   "sha256": "05940b806d6e82770cd7ade3387cb61e3f27b197394cba7402800e3bf683db26"
+  },
+  "talk-mercator-318m.v20261226T0000Z.json": {
+   "bytes": 384144
+  },
+  "talk-mercator-3221m.json": {
+   "bytes": 365214,
+   "sha256": "37b1f3c4db7fba9c8912bb83823a1d03a02ddba6db11483b327f8a67a684e9fd"
+  },
+  "talk-mercator-3221m.v20261226T0000Z.json": {
+   "bytes": 364510
+  },
+  "talk-mercator-34m.json": {
+   "bytes": 391708,
+   "sha256": "c84311f7136ea4f1a42d3f369ad9587f94c7ba22da07ebc437f482d870ff15ea"
+  },
+  "talk-mercator-34m.v20261226T0000Z.json": {
+   "bytes": 391014
+  },
+  "talk-mercator-3597m.json": {
+   "bytes": 358220,
+   "sha256": "68403855592d23254a521429e34ebf6fee489aad7e5b2a9dcb3fce5281296ef4"
+  },
+  "talk-mercator-3597m.v20261226T0000Z.json": {
+   "bytes": 357516
+  },
+  "talk-mercator-380m.json": {
+   "bytes": 384223,
+   "sha256": "d499310226ff22bf26c2289e14bd2b0e22c20ff0ab6dc1067cdf4b3e3dcfb6dc"
+  },
+  "talk-mercator-380m.v20261226T0000Z.json": {
+   "bytes": 383524
+  },
+  "talk-mercator-3992m.json": {
+   "bytes": 348672,
+   "sha256": "918fee5515ccd6c68d0ab73cf9dcb78e1ce7e724ae5ef5d98c8ee59ea827f17c"
+  },
+  "talk-mercator-3992m.v20261226T0000Z.json": {
+   "bytes": 347968
+  },
+  "talk-mercator-3m.json": {
+   "bytes": 393789,
+   "sha256": "6703ae5abca7702df0117e8fb56011773c15f76875a88a8ae332e770f1e02bde"
+  },
+  "talk-mercator-3m.v20261226T0000Z.json": {
+   "bytes": 393100
+  },
+  "talk-mercator-40m.json": {
+   "bytes": 391304,
+   "sha256": "bffbabbf00e79f09bba2112dfefa84dce5cacf80b7e040a194fb7dd3b29cd2d7"
+  },
+  "talk-mercator-40m.v20261226T0000Z.json": {
+   "bytes": 390610
+  },
+  "talk-mercator-4405m.json": {
+   "bytes": 337494,
+   "sha256": "18d3d9b1adc0a78c13fa2f79f6ec082e3da915935d5414a0dc6a37121809899b"
+  },
+  "talk-mercator-4405m.v20261226T0000Z.json": {
+   "bytes": 336790
+  },
+  "talk-mercator-454m.json": {
+   "bytes": 383567,
+   "sha256": "09bcd54201ec56dbf4ee2ee7a09901a25cc2a104117753b581222967984583a7"
+  },
+  "talk-mercator-454m.v20261226T0000Z.json": {
+   "bytes": 382868
+  },
+  "talk-mercator-47m.json": {
+   "bytes": 390838,
+   "sha256": "8501941ecc5f0a9bde56412aa1c7362f002110684cc0168bb820fd845d7723e0"
+  },
+  "talk-mercator-47m.v20261226T0000Z.json": {
+   "bytes": 390144
+  },
+  "talk-mercator-4833m.json": {
+   "bytes": 327232,
+   "sha256": "dbf2e79096cf9fc58352a2720d58a3b53d6415bef26866f361ee711d73913746"
+  },
+  "talk-mercator-4833m.v20261226T0000Z.json": {
+   "bytes": 326528
+  },
+  "talk-mercator-4m.json": {
+   "bytes": 393789,
+   "sha256": "264b4d83edac4981da10aeef2ca8b58be55b0a2d2b8b4d157b8fd755b508ed96"
+  },
+  "talk-mercator-4m.v20261226T0000Z.json": {
+   "bytes": 393100
+  },
+  "talk-mercator-5275m.json": {
+   "bytes": 317058,
+   "sha256": "97be694eac7781aab5c6f73a9d50f86ddbdfd8341f9a9f9119fce306d485679f"
+  },
+  "talk-mercator-5275m.v20261226T0000Z.json": {
+   "bytes": 316354
+  },
+  "talk-mercator-541m.json": {
+   "bytes": 382933,
+   "sha256": "522729cf65224fdc078feafb6c5ea1c5a323a463080b3ab6617a65ffc9e1b326"
+  },
+  "talk-mercator-541m.v20261226T0000Z.json": {
+   "bytes": 382234
+  },
+  "talk-mercator-56m.json": {
+   "bytes": 390340,
+   "sha256": "9e5df353f7af0cc0224e5fb3c581c413969f63f742a98853ea5b03265af995b9"
+  },
+  "talk-mercator-56m.v20261226T0000Z.json": {
+   "bytes": 389646
+  },
+  "talk-mercator-5m.json": {
+   "bytes": 393790,
+   "sha256": "e2d005239b5cbed17749ecf7ac309015b2dde38b37efaa15af1381638221521a"
+  },
+  "talk-mercator-5m.v20261226T0000Z.json": {
+   "bytes": 393101
+  },
+  "talk-mercator-644m.json": {
+   "bytes": 382355,
+   "sha256": "1282d4576fd7ed634ea8ead0156b771e238a23e3c06fc7d332cb7b2e4a477eb1"
+  },
+  "talk-mercator-644m.v20261226T0000Z.json": {
+   "bytes": 381656
+  },
+  "talk-mercator-66m.json": {
+   "bytes": 389876,
+   "sha256": "73812a5d2542d0e292ce75e77b74cd3ebf50cf3e7f9916632947d0983a44006e"
+  },
+  "talk-mercator-66m.v20261226T0000Z.json": {
+   "bytes": 389182
+  },
+  "talk-mercator-6m.json": {
+   "bytes": 393790,
+   "sha256": "b81537db875242798c8d1e93ff01712910da980e6843307c725dcdabcceda28a"
+  },
+  "talk-mercator-6m.v20261226T0000Z.json": {
+   "bytes": 393101
+  },
+  "talk-mercator-763m.json": {
+   "bytes": 381837,
+   "sha256": "4957c145e0bc31897867bde2e354c6df16101ce51716a28e392e8e1874854c51"
+  },
+  "talk-mercator-763m.v20261226T0000Z.json": {
+   "bytes": 381138
+  },
+  "talk-mercator-78m.json": {
+   "bytes": 389408,
+   "sha256": "21be48fc8bbdf2f76dd8c38ea023e2fd5199c997f8722888a87fee623a7cb21b"
+  },
+  "talk-mercator-78m.v20261226T0000Z.json": {
+   "bytes": 388714
+  },
+  "talk-mercator-8m.json": {
+   "bytes": 393777,
+   "sha256": "5319c87ce1b51233d1a47f12fa63a4d56ea590b143f427010d18ea9a6605dff5"
+  },
+  "talk-mercator-8m.v20261226T0000Z.json": {
+   "bytes": 393088
+  },
+  "talk-mercator-902m.json": {
+   "bytes": 381341,
+   "sha256": "63b8c1a1c36713eb6a9a5107040dbdf9f7e5d3c0b661bfac6ba97a6352c6c6e7"
+  },
+  "talk-mercator-902m.v20261226T0000Z.json": {
+   "bytes": 380642
+  },
+  "talk-mercator-92m.json": {
+   "bytes": 388846,
+   "sha256": "1cae59527f99f68fbffbbccda5b88a5802c5b6da0810250eee9a856460c7df1e"
+  },
+  "talk-mercator-92m.v20261226T0000Z.json": {
+   "bytes": 388152
+  }
+ },
+ "tiles": {
+  "tiles-talk-mercator-0m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-1062m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-10m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-110m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-11m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-1245m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-131m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-13m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-1452m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-156m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-1684m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-16m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-186m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-18m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-1942m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-2225m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-222m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-22m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-2533m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-25m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-266m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-2866m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-29m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-2m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-318m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-3221m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-34m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-3597m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-380m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-3992m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-3m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-40m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-4405m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-454m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-47m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-4833m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-4m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-5275m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-541m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-56m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-5m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-644m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-66m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-6m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-763m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-78m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-8m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-902m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-talk-mercator-92m": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

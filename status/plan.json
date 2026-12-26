@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "generated": "2026-12-26T10:41:42Z",
+ "mode": "full",
+ "products": {
+  "no3-mercator-levels": {
+   "tile_key": "no3-mercator-levels20261226T000000Zh+48-24u20261226T035015Z"
+  },
+  "po4-mercator-levels": {
+   "tile_key": "po4-mercator-levels20261226T000000Zh+48-24u20261226T035015Z"
+  },
+  "si-mercator-levels": {
+   "tile_key": "si-mercator-levels20261226T000000Zh+48-24u20261226T035015Z"
+  },
+  "o2-mercator-levels": {
+   "tile_key": "o2-mercator-levels20261226T000000Zh+48-24u20261226T034303Z"
+  },
+  "chl-mercator-levels": {
+   "tile_key": "chl-mercator-levels20261226T000000Zh+48-24u20261226T034717Z"
+  },
+  "ph-mercator-levels": {
+   "tile_key": "ph-mercator-levels20261226T000000Zh+48-24u20261226T034608Z"
+  },
+  "talk-mercator-levels": {
+   "tile_key": "talk-mercator-levels20261226T000000Zh+48-24u20261226T034608Z"
+  }
+ }
+}

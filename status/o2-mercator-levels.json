@@ -1,0 +1,559 @@
+{
+ "schema": 1,
+ "product": "o2-mercator-levels",
+ "title": "Mercator Ocean dissolved oxygen at each level, daily means",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T10:44:29Z",
+ "began": "2026-12-26T10:43:12Z",
+ "updated": "2026-12-26T04:57:51Z",
+ "hour": "2026-12-26T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2026-12-26T00:00:00Z"
+ ],
+ "files": {
+  "o2-mercator-0m.json": {
+   "bytes": 351315,
+   "sha256": "3322d333548ba6f46d677e08232a5a06561fa4bf6efcd823a85061f17c78564f"
+  },
+  "o2-mercator-0m.v20261226T0000Z.json": {
+   "bytes": 350636
+  },
+  "o2-mercator-1062m.json": {
+   "bytes": 334895,
+   "sha256": "f4ff295c4cebbfd3eb8a39e9e31effa29947ed7918bd89537ed2f061f8ba01af"
+  },
+  "o2-mercator-1062m.v20261226T0000Z.json": {
+   "bytes": 334201
+  },
+  "o2-mercator-10m.json": {
+   "bytes": 351294,
+   "sha256": "f8623c8c414e5646a9687b083e986ca33bc08510d9df41895e1205d1354f59c0"
+  },
+  "o2-mercator-10m.v20261226T0000Z.json": {
+   "bytes": 350610
+  },
+  "o2-mercator-110m.json": {
+   "bytes": 346746,
+   "sha256": "cdbf5521700c4ce7e07bcac1b3be590312d343189b2dd4a551d2e1a9c89aa6c6"
+  },
+  "o2-mercator-110m.v20261226T0000Z.json": {
+   "bytes": 346057
+  },
+  "o2-mercator-11m.json": {
+   "bytes": 351284,
+   "sha256": "3c1a4f129b46c9ebc5fda1229c3b98d7325826aa976dfb120096e4f9d2490fa9"
+  },
+  "o2-mercator-11m.v20261226T0000Z.json": {
+   "bytes": 350600
+  },
+  "o2-mercator-1245m.json": {
+   "bytes": 335271,
+   "sha256": "9753a0f6bcd00a61aa430de3333188fd4e38e91b15631bfddf559f3fcce02ba8"
+  },
+  "o2-mercator-1245m.v20261226T0000Z.json": {
+   "bytes": 334577
+  },
+  "o2-mercator-131m.json": {
+   "bytes": 345638,
+   "sha256": "13f44091926990bedc6dc1104478ebe5782067465e387e2ec636c2eec1199496"
+  },
+  "o2-mercator-131m.v20261226T0000Z.json": {
+   "bytes": 344949
+  },
+  "o2-mercator-13m.json": {
+   "bytes": 350918,
+   "sha256": "66a7e2669772c3794858cbb5c00fbb2220f0eaf2e69e8dd439728fdadd9efa9a"
+  },
+  "o2-mercator-13m.v20261226T0000Z.json": {
+   "bytes": 350234
+  },
+  "o2-mercator-1452m.json": {
+   "bytes": 336142,
+   "sha256": "ba258d6ba8c5f1f0b7a25631f2e70072c3af33005e665cc20913d073354c968e"
+  },
+  "o2-mercator-1452m.v20261226T0000Z.json": {
+   "bytes": 335448
+  },
+  "o2-mercator-156m.json": {
+   "bytes": 344503,
+   "sha256": "d697d207d46e073077e9108920492e250939e4e1ff63cd0d677f56e97811d3a0"
+  },
+  "o2-mercator-156m.v20261226T0000Z.json": {
+   "bytes": 343814
+  },
+  "o2-mercator-1684m.json": {
+   "bytes": 337275,
+   "sha256": "1283e6966cb11f1ff322b17e5038da0bc1ab6ec7f5e38d7e8e83429f223daeac"
+  },
+  "o2-mercator-1684m.v20261226T0000Z.json": {
+   "bytes": 336581
+  },
+  "o2-mercator-16m.json": {
+   "bytes": 350848,
+   "sha256": "730e2e905409383330fc1aa8f46313bb4f95c55f07dfe7daedaef7b727f31b8a"
+  },
+  "o2-mercator-16m.v20261226T0000Z.json": {
+   "bytes": 350164
+  },
+  "o2-mercator-186m.json": {
+   "bytes": 343375,
+   "sha256": "34b814f001c6b5a1a97e0c7841dfb129e10f8d00a3d64c904ab8f49a6e62f097"
+  },
+  "o2-mercator-186m.v20261226T0000Z.json": {
+   "bytes": 342686
+  },
+  "o2-mercator-18m.json": {
+   "bytes": 350756,
+   "sha256": "b263928d8c393c1671d921be35a2d16b16ffa361dd957f16df70d15730fc6aec"
+  },
+  "o2-mercator-18m.v20261226T0000Z.json": {
+   "bytes": 350072
+  },
+  "o2-mercator-1942m.json": {
+   "bytes": 338149,
+   "sha256": "6ca21496d149e33fad35594016858ba892ab9a2e53669c88838ddc36df252e78"
+  },
+  "o2-mercator-1942m.v20261226T0000Z.json": {
+   "bytes": 337455
+  },
+  "o2-mercator-2225m.json": {
+   "bytes": 338966,
+   "sha256": "54bd5dcefd8e878fcdf230b5da36566f594e4887ab7333df703406320daa81f4"
+  },
+  "o2-mercator-2225m.v20261226T0000Z.json": {
+   "bytes": 338272
+  },
+  "o2-mercator-222m.json": {
+   "bytes": 342233,
+   "sha256": "dbfd773b08e4e2f8caf242a71523816483c41eb56a5875bd739fa5e9f1ac36cd"
+  },
+  "o2-mercator-222m.v20261226T0000Z.json": {
+   "bytes": 341544
+  },
+  "o2-mercator-22m.json": {
+   "bytes": 350648,
+   "sha256": "afa08984f6a6255c75576d4d78ad36c5098ede31f9f837216678bdb251a4528b"
+  },
+  "o2-mercator-22m.v20261226T0000Z.json": {
+   "bytes": 349964
+  },
+  "o2-mercator-2533m.json": {
+   "bytes": 339565,
+   "sha256": "b244f5e52b01b96645ace2e92b40aeeb204a9c8a4742511a6c72cb85a1a117c3"
+  },
+  "o2-mercator-2533m.v20261226T0000Z.json": {
+   "bytes": 338871
+  },
+  "o2-mercator-25m.json": {
+   "bytes": 350524,
+   "sha256": "03efa39994dd05e6637de445a093a5584831a933d75811b441537ec39514636b"
+  },
+  "o2-mercator-25m.v20261226T0000Z.json": {
+   "bytes": 349840
+  },
+  "o2-mercator-266m.json": {
+   "bytes": 341046,
+   "sha256": "f400d1469cf59f4f3c2e3b84c8699a3ac58d9a0de3cbcbb115bfcd509143451f"
+  },
+  "o2-mercator-266m.v20261226T0000Z.json": {
+   "bytes": 340357
+  },
+  "o2-mercator-2866m.json": {
+   "bytes": 339129,
+   "sha256": "3d8eb90f9a41fdf2b1300b2019d98c18028b8e722e9ff0d78a2127266023f93d"
+  },
+  "o2-mercator-2866m.v20261226T0000Z.json": {
+   "bytes": 338435
+  },
+  "o2-mercator-29m.json": {
+   "bytes": 350402,
+   "sha256": "b993f363b6e4caa3efe48618c936e4f88d89909458a4a47117d9d97a8b122d52"
+  },
+  "o2-mercator-29m.v20261226T0000Z.json": {
+   "bytes": 349718
+  },
+  "o2-mercator-2m.json": {
+   "bytes": 351307,
+   "sha256": "77d734e4842da12faf4ad44c6be7c1d3e73465f85f67902cae5183a7f8efa5f4"
+  },
+  "o2-mercator-2m.v20261226T0000Z.json": {
+   "bytes": 350628
+  },
+  "o2-mercator-318m.json": {
+   "bytes": 339898,
+   "sha256": "890fcb6a8598ce8da2c15516625539cf45c1e0b84e2c46358a58faf590801739"
+  },
+  "o2-mercator-318m.v20261226T0000Z.json": {
+   "bytes": 339209
+  },
+  "o2-mercator-3221m.json": {
+   "bytes": 336907,
+   "sha256": "d6773d7dc7f3dd8fe48c7c0400af936d55076398f7ce6380629bbd8d33f0b3bd"
+  },
+  "o2-mercator-3221m.v20261226T0000Z.json": {
+   "bytes": 336213
+  },
+  "o2-mercator-34m.json": {
+   "bytes": 350257,
+   "sha256": "808ce14ed62cd04de32d566cd5d80674e5e0c209374ff0b8de9028543863859f"
+  },
+  "o2-mercator-34m.v20261226T0000Z.json": {
+   "bytes": 349573
+  },
+  "o2-mercator-3597m.json": {
+   "bytes": 333477,
+   "sha256": "e4de041e0f24078c4b52f5098460fb1339acae89fe93bd77337a31e1739935e6"
+  },
+  "o2-mercator-3597m.v20261226T0000Z.json": {
+   "bytes": 332783
+  },
+  "o2-mercator-380m.json": {
+   "bytes": 338863,
+   "sha256": "2c690d8ea2d837019b7c6a89f17b9f3d33fe866918008b07a6b1f1b08a90a458"
+  },
+  "o2-mercator-380m.v20261226T0000Z.json": {
+   "bytes": 338174
+  },
+  "o2-mercator-3992m.json": {
+   "bytes": 328725,
+   "sha256": "05e2d734695a9718038850c84335d458b6c40a989791abf9d4983e8d4babe4af"
+  },
+  "o2-mercator-3992m.v20261226T0000Z.json": {
+   "bytes": 328031
+  },
+  "o2-mercator-3m.json": {
+   "bytes": 351305,
+   "sha256": "90d41a7e82c66d2554649705dfbaf9d48547f9fe2dc242b35dc4ff9462f79983"
+  },
+  "o2-mercator-3m.v20261226T0000Z.json": {
+   "bytes": 350626
+  },
+  "o2-mercator-40m.json": {
+   "bytes": 350055,
+   "sha256": "ef4707486bb07a32d1ccd412cd33f5e4ee69545a6925595454f07788a70478a7"
+  },
+  "o2-mercator-40m.v20261226T0000Z.json": {
+   "bytes": 349371
+  },
+  "o2-mercator-4405m.json": {
+   "bytes": 323142,
+   "sha256": "d9ae7de997b4772a06989ca6baf7016c5d186c040ba7d29ebbabbf372dbf38d1"
+  },
+  "o2-mercator-4405m.v20261226T0000Z.json": {
+   "bytes": 322448
+  },
+  "o2-mercator-454m.json": {
+   "bytes": 337941,
+   "sha256": "98e9b06d387da369d304cd3e3bb154cd13af27f667e65d84325f03d26790c142"
+  },
+  "o2-mercator-454m.v20261226T0000Z.json": {
+   "bytes": 337252
+  },
+  "o2-mercator-47m.json": {
+   "bytes": 349821,
+   "sha256": "5800a85de3c8b2ac5207727dc7684d0972b8091240476951342007f482c99cd3"
+  },
+  "o2-mercator-47m.v20261226T0000Z.json": {
+   "bytes": 349137
+  },
+  "o2-mercator-4833m.json": {
+   "bytes": 318017,
+   "sha256": "b0bd096cf225279a6a123c4e6cb662a875ab13ec2eea6099f5531080f9522641"
+  },
+  "o2-mercator-4833m.v20261226T0000Z.json": {
+   "bytes": 317323
+  },
+  "o2-mercator-4m.json": {
+   "bytes": 351305,
+   "sha256": "4961427f527312e78217b217b1daf2e64760b7511f040e9342fb13a801f0219e"
+  },
+  "o2-mercator-4m.v20261226T0000Z.json": {
+   "bytes": 350626
+  },
+  "o2-mercator-5275m.json": {
+   "bytes": 312940,
+   "sha256": "a342c0fc0dca1cec00ed2c314fda74c8d585c7e34b579870f2ca3543671afb09"
+  },
+  "o2-mercator-5275m.v20261226T0000Z.json": {
+   "bytes": 312246
+  },
+  "o2-mercator-541m.json": {
+   "bytes": 337093,
+   "sha256": "b50e7be94931918a318eb746e6c078a1c4583c7e8e881443d4286ee5b38a0684"
+  },
+  "o2-mercator-541m.v20261226T0000Z.json": {
+   "bytes": 336404
+  },
+  "o2-mercator-56m.json": {
+   "bytes": 349559,
+   "sha256": "dbf123ad7560af19e3598e45dc34455bb585ae71d42b98001170b9bd209cfa13"
+  },
+  "o2-mercator-56m.v20261226T0000Z.json": {
+   "bytes": 348875
+  },
+  "o2-mercator-5m.json": {
+   "bytes": 351305,
+   "sha256": "547ec0917d4a5569feb72d384e4640d12bf18b165508dca51b50f4b6a010a1a1"
+  },
+  "o2-mercator-5m.v20261226T0000Z.json": {
+   "bytes": 350626
+  },
+  "o2-mercator-644m.json": {
+   "bytes": 336135,
+   "sha256": "6cf62f2525c04bfe00ee109b300a56d6af34e1d2284696ae6447fc48862323e3"
+  },
+  "o2-mercator-644m.v20261226T0000Z.json": {
+   "bytes": 335446
+  },
+  "o2-mercator-66m.json": {
+   "bytes": 349252,
+   "sha256": "f7320db7f51bfbfeda9a13a2beae9edc996020bc8046a4ebfb85911776605d41"
+  },
+  "o2-mercator-66m.v20261226T0000Z.json": {
+   "bytes": 348568
+  },
+  "o2-mercator-6m.json": {
+   "bytes": 351305,
+   "sha256": "591cb9e96f5348edab530b0043dcb06f8f3e2bf97f3d2e7f448a9a45b2b66713"
+  },
+  "o2-mercator-6m.v20261226T0000Z.json": {
+   "bytes": 350626
+  },
+  "o2-mercator-763m.json": {
+   "bytes": 335328,
+   "sha256": "34cb93c0104094b6fa3f1754575dc2486a82e5ecad3b1560d57d05a5da94be27"
+  },
+  "o2-mercator-763m.v20261226T0000Z.json": {
+   "bytes": 334639
+  },
+  "o2-mercator-78m.json": {
+   "bytes": 348759,
+   "sha256": "0ac3e5cadbfe964f34776a0ce0df551bbee2e973ded140d00a2fa20c1db23006"
+  },
+  "o2-mercator-78m.v20261226T0000Z.json": {
+   "bytes": 348075
+  },
+  "o2-mercator-8m.json": {
+   "bytes": 351295,
+   "sha256": "fd1ed091e56fa7ed81750b664e12f3797234110faf409a296d2c5a9d9f9f9ab0"
+  },
+  "o2-mercator-8m.v20261226T0000Z.json": {
+   "bytes": 350616
+  },
+  "o2-mercator-902m.json": {
+   "bytes": 334921,
+   "sha256": "a2a147484406992875bac6af0276941dc4145b1f17df2ad77e32fa746170464b"
+  },
+  "o2-mercator-902m.v20261226T0000Z.json": {
+   "bytes": 334232
+  },
+  "o2-mercator-92m.json": {
+   "bytes": 347868,
+   "sha256": "1bc4108a52541ae21b2ec953493c85fd30a3625bdfc11ee075336617a86b082f"
+  },
+  "o2-mercator-92m.v20261226T0000Z.json": {
+   "bytes": 347184
+  }
+ },
+ "tiles": {
+  "tiles-o2-mercator-0m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-1062m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-10m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-110m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-11m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-1245m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-131m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-13m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-1452m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-156m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-1684m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-16m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-186m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-18m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-1942m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-2225m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-222m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-22m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-2533m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-25m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-266m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-2866m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-29m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-2m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-318m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-3221m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-34m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-3597m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-380m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-3992m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-3m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-40m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-4405m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-454m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-47m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-4833m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-4m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-5275m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-541m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-56m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-5m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-644m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-66m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-6m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-763m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-78m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-8m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-902m": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o2-mercator-92m": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

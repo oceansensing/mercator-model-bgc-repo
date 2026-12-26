@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "o2-mercator",
+ "title": "Mercator Ocean surface dissolved oxygen",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T10:44:29Z",
+ "began": "2026-12-26T10:42:40Z",
+ "updated": "2026-12-26T04:57:51Z",
+ "hour": "2026-12-26T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2026-12-26T00:00:00Z"
+ ],
+ "files": {
+  "o2-mercator.json": {
+   "bytes": 5586433,
+   "sha256": "5c44c2ce73a33180925366328eaaf7a830ebb46211cb873d216a883d6c1478d8"
+  },
+  "o2-mercator.v20261226T0000Z.json": {
+   "bytes": 5585838
+  }
+ }
+}

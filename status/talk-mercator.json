@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "talk-mercator",
+ "title": "Mercator Ocean surface total alkalinity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T10:44:29Z",
+ "began": "2026-12-26T10:42:40Z",
+ "updated": "2026-12-26T04:57:51Z",
+ "hour": "2026-12-26T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2026-12-26T00:00:00Z"
+ ],
+ "files": {
+  "talk-mercator.json": {
+   "bytes": 6268546,
+   "sha256": "c5667def4e5bce7182ec842b75cd65941d4bb7a8d3b404da943a879ba4de103a"
+  },
+  "talk-mercator.v20261226T0000Z.json": {
+   "bytes": 6267943
+  }
+ }
+}
