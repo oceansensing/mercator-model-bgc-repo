@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "ph-mercator",
+ "title": "Mercator Ocean surface pH (total scale)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T10:45:25Z",
+ "began": "2027-01-02T10:43:20Z",
+ "updated": "2027-01-02T04:53:33Z",
+ "hour": "2027-01-02T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2027-01-02T00:00:00Z"
+ ],
+ "files": {
+  "ph-mercator.json": {
+   "bytes": 5512356,
+   "sha256": "011216a35adae6acf71285eca1f72c4ee39196e353a8394802a3af439915b39a"
+  },
+  "ph-mercator.v20270102T0000Z.json": {
+   "bytes": 5511761
+  }
+ }
+}

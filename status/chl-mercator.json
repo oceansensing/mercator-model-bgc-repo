@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "chl-mercator",
+ "title": "Mercator Ocean surface chlorophyll-a",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T10:45:25Z",
+ "began": "2027-01-02T10:43:20Z",
+ "updated": "2027-01-02T04:53:33Z",
+ "hour": "2027-01-02T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2027-01-02T00:00:00Z"
+ ],
+ "files": {
+  "chl-mercator.json": {
+   "bytes": 6193295,
+   "sha256": "2dd610d4539bcb258c72690317eb3b01a920b2e7adde49a98a0a8e1afc057e26"
+  },
+  "chl-mercator.v20270102T0000Z.json": {
+   "bytes": 6192696
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "pco2-mercator",
+ "title": "Mercator Ocean surface pCO2",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T10:45:25Z",
+ "began": "2027-01-02T10:43:20Z",
+ "updated": "2027-01-02T04:53:33Z",
+ "hour": "2027-01-02T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2027-01-02T00:00:00Z"
+ ],
+ "files": {
+  "pco2-mercator.json": {
+   "bytes": 5586582,
+   "sha256": "7cb385a73fc2294a2f85d774fee997332431d06c44c096065f5aa5cdb8d73022"
+  },
+  "pco2-mercator.v20270102T0000Z.json": {
+   "bytes": 5585979
+  }
+ }
+}

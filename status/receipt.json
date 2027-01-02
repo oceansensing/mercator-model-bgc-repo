@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T10:45:25Z",
+ "mode": "full",
+ "fates": {
+  "chl-mercator": "fresh",
+  "ph-mercator": "fresh",
+  "pco2-mercator": "fresh",
+  "o2-mercator": "fresh",
+  "talk-mercator": "fresh",
+  "no3-mercator": "fresh",
+  "po4-mercator": "fresh",
+  "no3-mercator-levels": "fresh",
+  "po4-mercator-levels": "fresh",
+  "si-mercator-levels": "fresh",
+  "o2-mercator-levels": "fresh",
+  "chl-mercator-levels": "fresh",
+  "ph-mercator-levels": "fresh",
+  "talk-mercator-levels": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {
+  "no3-mercator-levels": {},
+  "po4-mercator-levels": {},
+  "si-mercator-levels": {},
+  "o2-mercator-levels": {},
+  "chl-mercator-levels": {},
+  "ph-mercator-levels": {},
+  "talk-mercator-levels": {}
+ },
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {
+  "no3-mercator-levels": "no3-mercator-levels20270102T000000Zh+48-24u20270102T043441Z",
+  "po4-mercator-levels": "po4-mercator-levels20270102T000000Zh+48-24u20270102T043441Z",
+  "si-mercator-levels": "si-mercator-levels20270102T000000Zh+48-24u20270102T043441Z",
+  "o2-mercator-levels": "o2-mercator-levels20270102T000000Zh+48-24u20270102T042949Z",
+  "chl-mercator-levels": "chl-mercator-levels20270102T000000Zh+48-24u20270102T043115Z",
+  "ph-mercator-levels": "ph-mercator-levels20270102T000000Zh+48-24u20270102T043211Z",
+  "talk-mercator-levels": "talk-mercator-levels20270102T000000Zh+48-24u20270102T043211Z"
+ }
+}
